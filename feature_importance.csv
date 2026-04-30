@@ -1,0 +1,16 @@
+feature,importance
+tpi,0.408013143
+weather,0.182676144
+delay_ratio,0.162656947
+fatigue_index,0.162530822
+rider_shift_hours_today,0.027538411
+orders_completed_today,0.012395862
+delay_minutes,0.009338183
+estimated_speed_kmh,0.007466197
+speed_violation_ratio,0.005002942
+hour_of_day,0.004755637
+baseline_eta_min,0.003217931
+rider_experience_months,0.003216438
+delivery_distance_km,0.002420019
+day_of_week,0.002380113
+app_eta_min,0.001929886
